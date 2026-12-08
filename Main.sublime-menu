@@ -1,0 +1,12 @@
+[
+    {
+        "caption": "Tools",
+        "id": "tools",
+        "children": [
+            {
+                "caption": "Validate Crypto Address",
+                "command": "crypto_address_validate"
+            }
+        ]
+    }
+]
